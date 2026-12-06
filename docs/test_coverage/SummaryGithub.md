@@ -3,8 +3,8 @@
 
 |||
 |:---|:---|
-| Generated on: | 11/29/2026 - 1:44:59 AM |
-| Coverage date: | 11/29/2026 - 1:44:56 AM |
+| Generated on: | 12/6/2026 - 1:58:29 AM |
+| Coverage date: | 12/6/2026 - 1:58:26 AM |
 | Parser: | Cobertura |
 | Assemblies: | 3 |
 | Classes: | 8 |
@@ -26,7 +26,7 @@
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**QuickstartTemplate.ApplicationCore**|**100%**|****|
+|**QuickstartTemplate.ApplicationCore**|**100%**||
 |QuickstartTemplate.ApplicationCore.ApplicationCoreSetup|100%||
 
 </details>
